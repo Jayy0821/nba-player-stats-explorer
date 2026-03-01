@@ -1,6 +1,6 @@
-# 🏀 NBA Player Stats Explorer
+#  NBA Player Stats Explorer
 
-## 🎯 Objectif du projet
+##  Objectif du projet
 **NBA Player Stats Explorer** est une application interactive développée en **Python** avec **Streamlit**.  
 Elle permet d’explorer et de visualiser les statistiques des joueurs NBA saison par saison, à partir des données de **Basketball-Reference.com**.
 
@@ -13,12 +13,12 @@ L’objectif est de fournir une interface simple et intuitive pour :
 
 ## ⚙️ Fonctionnalités principales
 
-### 🔍 Filtres interactifs
+###  Filtres interactifs
 - Sélection de l’année (1950 à aujourd’hui)
 - Filtres par équipe, poste, nombre de matchs, minutes par match
 - Choix du thème clair ou sombre
 
-### 📊 Visualisations incluses
+###  Visualisations incluses
 - **Leaderboards** : top marqueurs, passeurs, rebondeurs, efficacité au tir
 - **Distributions** : histogrammes interactifs sur n’importe quelle statistique
 - **Profils d’équipes** : moyennes de performance et graphiques comparatifs
@@ -26,12 +26,12 @@ L’objectif est de fournir une interface simple et intuitive pour :
 - **Corrélations** : matrice des relations entre variables statistiques
 - **Similarité joueurs** *(optionnelle)* : comparaison de profils avec *scikit-learn*
 
-### 💾 Téléchargement
+###  Téléchargement
 - Export CSV des données filtrées
 
 ---
 
-## 🧩 Technologies utilisées
+##  Technologies utilisées
 | Catégorie | Bibliothèque |
 |------------|---------------|
 | Interface | **Streamlit** |
@@ -42,9 +42,9 @@ L’objectif est de fournir une interface simple et intuitive pour :
 
 ---
 
-## 🚀 Installation et exécution
+##  Installation et exécution
 
-### 1️⃣ Cloner le projet
+###  Cloner le projet
 ```bash
 git clone https://github.com/Jayy0821/nba-player-stats-explorer.git
 cd nba-player-stats-explorer
